@@ -1,0 +1,1 @@
+{"name":"Local: ep1","url":"d:\\CS Fundamentals With Phiton Spring 2026\\Phitron\\Module 7 Array\\ep1.c","tests":[{"id":1779880127352,"input":"5\n10 20 30 40 50  ","output":"10 20 30 40 50  "}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CS Fundamentals With Phiton Spring 2026\\Phitron\\Module 7 Array\\ep1.c","group":"local","local":true}
